@@ -1,0 +1,41 @@
+# Refreshes the four statistics images under assets/stats/ from public GitHub data.
+# - Uses only the built-in GITHUB_TOKEN (no personal access token, no other secret, no paid service).
+# - Commits only when something a visitor can see has changed.
+# - If fetching or validation fails, the job fails visibly and the existing images stay in place.
+# Docs: .github/scripts/README.md
+name: Update profile statistics
+
+on:
+  schedule:
+    - cron: "17 3 * * *"      # once a day, 03:17 UTC (off the busy top-of-hour)
+  workflow_dispatch:           # manual run from the Actions tab
+
+# Least privilege: read by default; the single job below gets write access to contents only.
+permissions:
+  contents: read
+
+concurrency:
+  group: update-profile-stats
+  cancel-in-progress: false
+
+jobs:
+  update:
+    # Never run on forks of this repository.
+    if: github.repository == 'dhrv9023/dhrv9023'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: true   # needed so the final step can push with the built-in token
+
+      - name: Fetch, validate and render statistics
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/profile_stats/update.py
+
+      - name: Commit changed statistics
+        run: bash .github/scripts/commit_if_changed.sh
