@@ -186,13 +186,13 @@ Five projects, in the order I'd explain them. The diagrams are concept sketches 
 ## Chapter 05 — Character Status
 
 <!-- stats:banner:start -->
-> **Static snapshot, 15 December 2026.** These figures were captured once and are not live, so they will drift until they are refreshed.
+> **Automatically updated statistics.** Last updated 16 December 2026 from public GitHub data by a scheduled workflow. Figures cover public activity only.
 
 <!-- stats:banner:end -->
 <!-- stats:metrics:start -->
 <div align="center">
 
-<img src="assets/stats/character-status-compact.svg" width="480" alt="Character status as of 15 December 2026: 18 repositories, 0 stars, 0 followers, 1 following, 301 contributions in 2026, 68 active days.">
+<img src="assets/stats/character-status-compact.svg" width="480" alt="Character status as of 16 December 2026: 18 repositories, 0 stars, 0 followers, 1 following, 302 contributions in 2026, 68 active days.">
 
 </div>
 
@@ -201,7 +201,7 @@ Five projects, in the order I'd explain them. The diagrams are concept sketches 
 | Public repositories | 18 |
 | Stars received | 0 |
 | Followers / following | 0 / 1 |
-| Contributions in 2026 | 301 |
+| Contributions in 2026 | 302 |
 | Active contribution days in 2026 | 68 |
 
 <!-- stats:metrics:end -->
@@ -212,11 +212,11 @@ The account is under a year old, so zeros are expected and shown as they are.
 <!-- stats:calendar:start -->
 <div align="center">
 
-<img src="assets/stats/contributions-compact.svg" width="480" alt="Contribution calendar for the 26 weeks ending 15 December 2026: 190 contributions on 50 days.">
+<img src="assets/stats/contributions-compact.svg" width="480" alt="Contribution calendar for the 26 weeks ending 16 December 2026: 191 contributions on 50 days.">
 
 </div>
 
-The last 26 weeks hold 190 contributions on 50 days. Across all of 2026 the total is 301 contributions on 68 days.
+The last 26 weeks hold 191 contributions on 50 days. Across all of 2026 the total is 302 contributions on 68 days.
 
 <!-- stats:calendar:end -->
 ### Streak log
@@ -224,7 +224,7 @@ The last 26 weeks hold 190 contributions on 50 days. Across all of 2026 the tota
 <!-- stats:streak:start -->
 <div align="center">
 
-<img src="assets/stats/streak-compact.svg" width="480" alt="Streaks as of 15 December 2026: current streak 1 day, longest streak 4 days, 301 contributions in 2026.">
+<img src="assets/stats/streak-compact.svg" width="480" alt="Streaks as of 16 December 2026: current streak 1 day, longest streak 4 days, 302 contributions in 2026.">
 
 </div>
 
