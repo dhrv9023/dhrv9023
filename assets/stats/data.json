@@ -1741,14 +1741,14 @@
    "level": 0
   },
   {
-   "count": 2,
+   "count": 4,
    "date": "2026-12-15",
    "level": 1
   },
   {
-   "count": 0,
+   "count": 3,
    "date": "2026-12-16",
-   "level": 0
+   "level": 1
   },
   {
    "count": 0,
@@ -1826,7 +1826,7 @@
    "level": 0
   }
  ],
- "fetched_at": "2026-12-16T14:22:23+00:00",
+ "fetched_at": "2026-12-17T09:47:54+00:00",
  "languages": {
   "DADS": {
    "CSS": 4003,
@@ -1842,10 +1842,10 @@
   },
   "OFFICE": {
    "CSS": 7492,
-   "HTML": 955,
-   "JavaScript": 242321,
+   "HTML": 975,
+   "JavaScript": 650142,
    "PLpgSQL": 108927,
-   "TypeScript": 2636326
+   "TypeScript": 3333346
   },
   "Reponnator": {
    "CSS": 10874,
@@ -1931,7 +1931,7 @@
  },
  "mode": "live",
  "repo_count_listed": 18,
- "snapshot_date": "2026-12-16",
+ "snapshot_date": "2026-12-17",
  "source": "graphql",
  "stars": 0,
  "user": {
