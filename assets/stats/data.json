@@ -1776,14 +1776,14 @@
    "level": 4
   },
   {
-   "count": 3,
+   "count": 9,
    "date": "2026-12-22",
-   "level": 1
+   "level": 3
   },
   {
-   "count": 0,
+   "count": 10,
    "date": "2026-12-23",
-   "level": 0
+   "level": 4
   },
   {
    "count": 0,
@@ -1826,7 +1826,7 @@
    "level": 0
   }
  ],
- "fetched_at": "2026-12-23T09:57:27+00:00",
+ "fetched_at": "2026-12-24T10:20:53+00:00",
  "languages": {
   "DADS": {
    "CSS": 4003,
@@ -1889,7 +1889,9 @@
    "JavaScript": 33761
   },
   "driftwatch2": {
-   "Python": 124606
+   "Dockerfile": 1207,
+   "Mako": 579,
+   "Python": 352176
   },
   "dsai": {},
   "git_project": {
@@ -1938,7 +1940,7 @@
  },
  "mode": "live",
  "repo_count_listed": 20,
- "snapshot_date": "2026-12-23",
+ "snapshot_date": "2026-12-24",
  "source": "graphql",
  "stars": 0,
  "user": {

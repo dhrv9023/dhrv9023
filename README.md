@@ -186,13 +186,13 @@ Five projects, in the order I'd explain them. The diagrams are concept sketches 
 ## Chapter 05 — Character Status
 
 <!-- stats:banner:start -->
-> **Automatically updated statistics.** Last updated 23 December 2026 from public GitHub data by a scheduled workflow. Figures cover public activity only.
+> **Automatically updated statistics.** Last updated 24 December 2026 from public GitHub data by a scheduled workflow. Figures cover public activity only.
 
 <!-- stats:banner:end -->
 <!-- stats:metrics:start -->
 <div align="center">
 
-<img src="assets/stats/character-status-compact.svg" width="480" alt="Character status as of 23 December 2026: 20 repositories, 0 stars, 0 followers, 1 following, 352 contributions in 2026, 74 active days.">
+<img src="assets/stats/character-status-compact.svg" width="480" alt="Character status as of 24 December 2026: 20 repositories, 0 stars, 0 followers, 1 following, 368 contributions in 2026, 75 active days.">
 
 </div>
 
@@ -201,8 +201,8 @@ Five projects, in the order I'd explain them. The diagrams are concept sketches 
 | Public repositories | 20 |
 | Stars received | 0 |
 | Followers / following | 0 / 1 |
-| Contributions in 2026 | 352 |
-| Active contribution days in 2026 | 74 |
+| Contributions in 2026 | 368 |
+| Active contribution days in 2026 | 75 |
 
 <!-- stats:metrics:end -->
 The account is under a year old, so zeros are expected and shown as they are.
@@ -212,11 +212,11 @@ The account is under a year old, so zeros are expected and shown as they are.
 <!-- stats:calendar:start -->
 <div align="center">
 
-<img src="assets/stats/contributions-compact.svg" width="480" alt="Contribution calendar for the 26 weeks ending 23 December 2026: 241 contributions on 56 days.">
+<img src="assets/stats/contributions-compact.svg" width="480" alt="Contribution calendar for the 26 weeks ending 24 December 2026: 257 contributions on 57 days.">
 
 </div>
 
-The last 26 weeks hold 241 contributions on 56 days. Across all of 2026 the total is 352 contributions on 74 days.
+The last 26 weeks hold 257 contributions on 57 days. Across all of 2026 the total is 368 contributions on 75 days.
 
 <!-- stats:calendar:end -->
 ### Streak log
@@ -224,11 +224,11 @@ The last 26 weeks hold 241 contributions on 56 days. Across all of 2026 the tota
 <!-- stats:streak:start -->
 <div align="center">
 
-<img src="assets/stats/streak-compact.svg" width="480" alt="Streaks as of 23 December 2026: current streak 3 days, longest streak 4 days, 352 contributions in 2026.">
+<img src="assets/stats/streak-compact.svg" width="480" alt="Streaks as of 24 December 2026: current streak 4 days, longest streak 4 days, 368 contributions in 2026.">
 
 </div>
 
-Current streak: **3 days**. Longest streak: **4 days**. Both are counted within 2026 only, and the account was created on 19 February 2026.
+Current streak: **4 days**. Longest streak: **4 days**. Both are counted within 2026 only, and the account was created on 19 February 2026.
 
 <!-- stats:streak:end -->
 ### Ability distribution
@@ -236,15 +236,15 @@ Current streak: **3 days**. Longest streak: **4 days**. Both are counted within 
 <!-- stats:languages:start -->
 <div align="center">
 
-<img src="assets/stats/languages-compact.svg" width="480" alt="Language share by bytes of code: TypeScript 52.0%, Python 32.5%, JavaScript 14.1%, PLpgSQL 1.1%, Shell 0.1%, Rust 0.1%, other 0.1%.">
+<img src="assets/stats/languages-compact.svg" width="480" alt="Language share by bytes of code: TypeScript 51.1%, Python 33.6%, JavaScript 13.9%, PLpgSQL 1.1%, Shell 0.1%, Rust 0.1%, other 0.1%.">
 
 </div>
 
 | Language | Share |
 |---|---|
-| TypeScript | 52.0% |
-| Python | 32.5% |
-| JavaScript | 14.1% |
+| TypeScript | 51.1% |
+| Python | 33.6% |
+| JavaScript | 13.9% |
 | PLpgSQL | 1.1% |
 | Shell, Rust, other | 0.3% combined |
 
