@@ -693,7 +693,7 @@
   {
    "count": 5,
    "date": "2026-05-19",
-   "level": 2
+   "level": 1
   },
   {
    "count": 0,
@@ -713,7 +713,7 @@
   {
    "count": 5,
    "date": "2026-05-23",
-   "level": 2
+   "level": 1
   },
   {
    "count": 8,
@@ -823,7 +823,7 @@
   {
    "count": 10,
    "date": "2026-06-14",
-   "level": 3
+   "level": 2
   },
   {
    "count": 0,
@@ -1033,7 +1033,7 @@
   {
    "count": 5,
    "date": "2026-07-26",
-   "level": 2
+   "level": 1
   },
   {
    "count": 0,
@@ -1118,7 +1118,7 @@
   {
    "count": 5,
    "date": "2026-08-12",
-   "level": 2
+   "level": 1
   },
   {
    "count": 2,
@@ -1233,7 +1233,7 @@
   {
    "count": 10,
    "date": "2026-09-04",
-   "level": 3
+   "level": 2
   },
   {
    "count": 0,
@@ -1338,7 +1338,7 @@
   {
    "count": 5,
    "date": "2026-09-25",
-   "level": 2
+   "level": 1
   },
   {
    "count": 0,
@@ -1758,7 +1758,7 @@
   {
    "count": 5,
    "date": "2026-12-18",
-   "level": 2
+   "level": 1
   },
   {
    "count": 0,
@@ -1783,7 +1783,7 @@
   {
    "count": 10,
    "date": "2026-12-23",
-   "level": 3
+   "level": 2
   },
   {
    "count": 7,
@@ -1796,9 +1796,9 @@
    "level": 4
   },
   {
-   "count": 4,
+   "count": 21,
    "date": "2026-12-26",
-   "level": 1
+   "level": 4
   },
   {
    "count": 0,
@@ -1826,7 +1826,7 @@
    "level": 0
   }
  ],
- "fetched_at": "2026-12-26T09:56:38+00:00",
+ "fetched_at": "2026-12-27T10:15:45+00:00",
  "languages": {
   "DADS": {
    "CSS": 4003,
@@ -1848,13 +1848,14 @@
    "TypeScript": 3333346
   },
   "Reponnator": {
-   "CSS": 30095,
-   "Dockerfile": 999,
+   "CSS": 51847,
+   "Dockerfile": 1489,
    "HTML": 975,
-   "JavaScript": 1017,
-   "Python": 2225607,
+   "JavaScript": 37667,
+   "PowerShell": 6621,
+   "Python": 2839289,
    "Shell": 4442,
-   "TypeScript": 595438
+   "TypeScript": 776457
   },
   "ZORO": {
    "CSS": 23925,
@@ -1891,7 +1892,7 @@
   "driftwatch2": {
    "Dockerfile": 1207,
    "Mako": 579,
-   "Python": 637295
+   "Python": 885873
   },
   "dsai": {},
   "git_project": {
@@ -1940,7 +1941,7 @@
  },
  "mode": "live",
  "repo_count_listed": 20,
- "snapshot_date": "2026-12-26",
+ "snapshot_date": "2026-12-27",
  "source": "graphql",
  "stars": 0,
  "user": {
