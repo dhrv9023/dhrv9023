@@ -658,7 +658,7 @@
   {
    "count": 6,
    "date": "2026-05-12",
-   "level": 2
+   "level": 1
   },
   {
    "count": 0,
@@ -673,7 +673,7 @@
   {
    "count": 17,
    "date": "2026-05-15",
-   "level": 4
+   "level": 3
   },
   {
    "count": 0,
@@ -683,7 +683,7 @@
   {
    "count": 12,
    "date": "2026-05-17",
-   "level": 3
+   "level": 2
   },
   {
    "count": 0,
@@ -708,7 +708,7 @@
   {
    "count": 18,
    "date": "2026-05-22",
-   "level": 4
+   "level": 3
   },
   {
    "count": 5,
@@ -1068,7 +1068,7 @@
   {
    "count": 7,
    "date": "2026-08-02",
-   "level": 2
+   "level": 1
   },
   {
    "count": 4,
@@ -1098,7 +1098,7 @@
   {
    "count": 6,
    "date": "2026-08-08",
-   "level": 2
+   "level": 1
   },
   {
    "count": 0,
@@ -1213,7 +1213,7 @@
   {
    "count": 7,
    "date": "2026-08-31",
-   "level": 2
+   "level": 1
   },
   {
    "count": 0,
@@ -1268,12 +1268,12 @@
   {
    "count": 12,
    "date": "2026-09-11",
-   "level": 3
+   "level": 2
   },
   {
    "count": 12,
    "date": "2026-09-12",
-   "level": 3
+   "level": 2
   },
   {
    "count": 9,
@@ -1678,7 +1678,7 @@
   {
    "count": 6,
    "date": "2026-12-02",
-   "level": 2
+   "level": 1
   },
   {
    "count": 1,
@@ -1693,7 +1693,7 @@
   {
    "count": 7,
    "date": "2026-12-05",
-   "level": 2
+   "level": 1
   },
   {
    "count": 0,
@@ -1773,7 +1773,7 @@
   {
    "count": 13,
    "date": "2026-12-21",
-   "level": 3
+   "level": 2
   },
   {
    "count": 9,
@@ -1788,27 +1788,27 @@
   {
    "count": 7,
    "date": "2026-12-24",
-   "level": 2
+   "level": 1
   },
   {
    "count": 19,
    "date": "2026-12-25",
-   "level": 4
+   "level": 3
   },
   {
    "count": 21,
    "date": "2026-12-26",
+   "level": 3
+  },
+  {
+   "count": 29,
+   "date": "2026-12-27",
    "level": 4
   },
   {
-   "count": 0,
-   "date": "2026-12-27",
-   "level": 0
-  },
-  {
-   "count": 0,
+   "count": 1,
    "date": "2026-12-28",
-   "level": 0
+   "level": 1
   },
   {
    "count": 0,
@@ -1826,7 +1826,7 @@
    "level": 0
   }
  ],
- "fetched_at": "2026-12-27T10:15:45+00:00",
+ "fetched_at": "2026-12-28T11:27:55+00:00",
  "languages": {
   "DADS": {
    "CSS": 4003,
@@ -1892,7 +1892,7 @@
   "driftwatch2": {
    "Dockerfile": 1207,
    "Mako": 579,
-   "Python": 885873
+   "Python": 1278648
   },
   "dsai": {},
   "git_project": {
@@ -1941,7 +1941,7 @@
  },
  "mode": "live",
  "repo_count_listed": 20,
- "snapshot_date": "2026-12-27",
+ "snapshot_date": "2026-12-28",
  "source": "graphql",
  "stars": 0,
  "user": {
