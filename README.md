@@ -186,13 +186,13 @@ Five projects, in the order I'd explain them. The diagrams are concept sketches 
 ## Chapter 05 — Character Status
 
 <!-- stats:banner:start -->
-> **Automatically updated statistics.** Last updated 28 December 2026 from public GitHub data by a scheduled workflow. Figures cover public activity only.
+> **Automatically updated statistics.** Last updated 29 December 2026 from public GitHub data by a scheduled workflow. Figures cover public activity only.
 
 <!-- stats:banner:end -->
 <!-- stats:metrics:start -->
 <div align="center">
 
-<img src="assets/stats/character-status-compact.svg" width="480" alt="Character status as of 28 December 2026: 20 repositories, 0 stars, 0 followers, 1 following, 445 contributions in 2026, 80 active days.">
+<img src="assets/stats/character-status-compact.svg" width="480" alt="Character status as of 29 December 2026: 20 repositories, 0 stars, 0 followers, 1 following, 445 contributions in 2026, 80 active days.">
 
 </div>
 
@@ -212,7 +212,7 @@ The account is under a year old, so zeros are expected and shown as they are.
 <!-- stats:calendar:start -->
 <div align="center">
 
-<img src="assets/stats/contributions-compact.svg" width="480" alt="Contribution calendar for the 26 weeks ending 28 December 2026: 333 contributions on 61 days.">
+<img src="assets/stats/contributions-compact.svg" width="480" alt="Contribution calendar for the 26 weeks ending 29 December 2026: 333 contributions on 61 days.">
 
 </div>
 
@@ -224,7 +224,7 @@ The last 26 weeks hold 333 contributions on 61 days. Across all of 2026 the tota
 <!-- stats:streak:start -->
 <div align="center">
 
-<img src="assets/stats/streak-compact.svg" width="480" alt="Streaks as of 28 December 2026: current streak 9 days, longest streak 9 days, 445 contributions in 2026.">
+<img src="assets/stats/streak-compact.svg" width="480" alt="Streaks as of 29 December 2026: current streak 9 days, longest streak 9 days, 445 contributions in 2026.">
 
 </div>
 
